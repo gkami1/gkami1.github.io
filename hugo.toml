@@ -1,0 +1,16 @@
+baseURL = "https://gkami1.github.io/"
+locale = "en-us"
+title = "Kamil Gabdulkhakov"
+theme = "PaperMod"
+
+[params]
+  description = "GPU performance, LLM inference and notes from production"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 1
