@@ -9,6 +9,18 @@ theme = "PaperMod"
   ShowCodeCopyButtons = true
   ShowToc = true
 
+  [params.homeInfoParams]
+    Title = "Kamil Gabdulkhakov"
+    Content = "GPU performance, LLM inference and notes from production."
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/kamil-gabdulkhakov-764b64432"
+
+  [[params.socialIcons]]
+    name = "x"
+    url = "https://x.com/realgkamil"
+
 [menu]
   [[menu.main]]
     name = "Posts"

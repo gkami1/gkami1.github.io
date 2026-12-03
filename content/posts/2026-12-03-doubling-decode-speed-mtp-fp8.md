@@ -155,4 +155,4 @@ curl -s localhost:8000/metrics | grep -E 'spec_decode_num_(accepted|draft)_token
 
 For our worst case, the 33 minutes of model time in that failed agent task now becomes **~17 minutes**, comfortably inside the 40-minute budget.
 
-*Questions or a different result on your setup? Reach out. I'm especially curious how MTP acceptance looks on other workloads.*
+*Questions or a different result on your setup? Reach out on [LinkedIn](https://www.linkedin.com/in/kamil-gabdulkhakov-764b64432) or [X](https://x.com/realgkamil). I'm especially curious how MTP acceptance looks on other workloads.*
